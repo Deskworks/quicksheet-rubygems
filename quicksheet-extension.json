@@ -1,0 +1,8 @@
+{
+  "name": "rubygems",
+  "prefix": "gem",
+  "version": "1.0.0",
+  "description": "Ruby gem lookup and search via rubygems.org. No API key required.",
+  "entry": "dotnet build --tl:false -nologo -v q QuickSheetRubyGems.csproj 1>&2 && dotnet run --no-build --project QuickSheetRubyGems.csproj",
+  "minProtocolVersion": 1
+}
